@@ -1,16 +1,57 @@
-## Hi there 👋
+```html
+<div align="center">
 
-<!--
-**ayuwshiii/ayuwshiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 💜 Hey there! I'm Ayushi
 
-Here are some ideas to get you started:
+### ✨ Computer Science Student | Aspiring Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌷 Welcome to my GitHub profile!
+
+</div>
+
+---
+
+## 🌸 About Me
+
+- 🎓 3rd Year Computer Science Student
+- 💻 Interested in Programming and Web Development
+- 🧠 Exploring Artificial Intelligence & Machine Learning
+- 🌱 Currently learning Deep Learning
+- ✨ Learning, building and growing one project at a time!
+
+---
+
+## 💻 Tech Stack
+
+- **Languages:** Python
+- **Libraries:** NumPy
+- **Web Development:** HTML5
+- **Currently Exploring:** Machine Learning, Deep Learning & AI
+
+---
+
+## 🚀 My Goals
+
+- Build interesting coding projects
+- Improve my programming skills
+- Explore AI and Machine Learning
+- Contribute to open-source projects
+
+---
+
+## 💜 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayuwshiii&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayuwshiii&layout=compact&theme=tokyonight)
+
+---
+
+<div align="center">
+
+### 🌷 Thanks for visiting my profile!
+
+*Keep learning. Keep building. Keep growing.* 💜
+
+</div>
+```
